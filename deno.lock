@@ -1,0 +1,38 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@dudasaus/env-or-throw@^1.0.1": "1.0.1",
+    "jsr:@std/bytes@^1.0.6": "1.0.6",
+    "jsr:@std/crypto@^1.1.0": "1.1.0",
+    "jsr:@std/encoding@^1.0.10": "1.0.10",
+    "jsr:@std/uuid@^1.1.1": "1.1.1"
+  },
+  "jsr": {
+    "@dudasaus/env-or-throw@1.0.1": {
+      "integrity": "add65b58789e4e209150f60f4ac8d921fac2a73c1bb89d166c918ec3f3cca479"
+    },
+    "@std/bytes@1.0.6": {
+      "integrity": "f6ac6adbd8ccd99314045f5703e23af0a68d7f7e58364b47d2c7f408aeb5820a"
+    },
+    "@std/crypto@1.1.0": {
+      "integrity": "b8d6d0a6377a32b213af2661ed7bf1062d94feac0c57def5526a8e74a95c3ec8"
+    },
+    "@std/encoding@1.0.10": {
+      "integrity": "8783c6384a2d13abd5e9e87a7ae0520a30e9f56aeeaa3bdf910a3eaaf5c811a1"
+    },
+    "@std/uuid@1.1.1": {
+      "integrity": "7b49060282d90f72fec64952f8c7a2914cbe6fdba3eca665f8cedc90830154a7",
+      "dependencies": [
+        "jsr:@std/bytes",
+        "jsr:@std/crypto"
+      ]
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@dudasaus/env-or-throw@^1.0.1",
+      "jsr:@std/encoding@^1.0.10",
+      "jsr:@std/uuid@^1.1.1"
+    ]
+  }
+}

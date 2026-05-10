@@ -1,0 +1,14 @@
+{
+	"fmt": {
+		"indentWidth": 4,
+		"useTabs": true
+	},
+	"tasks": {
+		"dev": "deno run -EN --env main.ts"
+	},
+	"imports": {
+		"@dudasaus/env-or-throw": "jsr:@dudasaus/env-or-throw@^1.0.1",
+		"@std/encoding": "jsr:@std/encoding@^1.0.10",
+		"@std/uuid": "jsr:@std/uuid@^1.1.1"
+	}
+}
